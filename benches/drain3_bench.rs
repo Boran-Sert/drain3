@@ -1,247 +1,86 @@
-use criterion::{black_box, criterion_group, criterion_main, Criterion, Throughput};
-use drain3::{train, Config};
-use std::sync::Arc;
-use std::thread;
+//! `cargo bench`: train, find and parse on a synthetic corpus.
+//!
+//! The cross-implementation comparison on real logs lives in `bench/compare/`.
 
-struct Rng(u64);
+use criterion::{black_box, criterion_group, criterion_main, BenchmarkId, Criterion, Throughput};
+use drain3::{Config, Drain, MaskingInstruction};
 
-impl Rng {
-    fn new(seed: u64) -> Self {
-        Self(seed)
-    }
-
-    fn next(&mut self) -> u64 {
-        self.0 = self.0.wrapping_mul(1664525).wrapping_add(1013904223);
-        self.0
-    }
-
-    fn gen_range(&mut self, max: u64) -> u64 {
-        self.next() % max
-    }
-}
-
-fn bench_drain3(c: &mut Criterion) {
-    const N_LINES: usize = 5000;
-    let mut rng = Rng::new(99);
-
-    let formatters: [fn(&mut Rng) -> String; 5] = [
-        |rng| {
-            format!(
-                "svc auth user {} status ok latency {} region us-east-1 method GET",
-                rng.gen_range(10_000),
-                rng.gen_range(10_000)
-            )
-        },
-        |rng| {
-            format!(
-                "svc billing user {} amount {} currency USD region eu-west-1 method POST",
-                rng.gen_range(10_000),
-                rng.gen_range(10_000)
-            )
-        },
-        |rng| {
-            format!(
-                "svc gateway request {} upstream {} duration 42 region ap-south-1 method PUT",
-                rng.gen_range(10_000),
-                rng.gen_range(10_000)
-            )
-        },
-        |rng| {
-            format!(
-                "svc storage bucket {} object {} size 1024 region us-west-2 method DELETE",
-                rng.gen_range(10_000),
-                rng.gen_range(10_000)
-            )
-        },
-        |rng| {
-            format!(
-                "svc scheduler job {} worker {} priority high region us-central-1 method PATCH",
-                rng.gen_range(10_000),
-                rng.gen_range(10_000)
-            )
-        },
-    ];
-    let mut merge_lines = Vec::with_capacity(N_LINES);
-    for i in 0..N_LINES {
-        merge_lines.push(formatters[i % formatters.len()](&mut rng));
-    }
-    let train_merge = &merge_lines[..N_LINES / 10];
-
-    rng = Rng::new(99);
-    let mut fanout_lines = Vec::with_capacity(N_LINES);
-    for i in 0..N_LINES {
-        let a = b'a' + ((i / 676) % 26) as u8;
-        let b = b'a' + ((i / 26) % 26) as u8;
-        let c = b'a' + (i % 26) as u8;
-        fanout_lines.push(format!(
-            "host{}{}{} svc request id {} status ok",
-            a as char,
-            b as char,
-            c as char,
-            rng.gen_range(10_000)
-        ));
-    }
-
-    {
-        let mut group = c.benchmark_group("drain3");
-        group.throughput(Throughput::Elements(train_merge.len() as u64));
-        group.bench_function("train_merge", |b| {
-            b.iter(|| train(black_box(train_merge), Config::default()).unwrap());
-        });
-        group.finish();
-    }
-
-    {
-        let mut group = c.benchmark_group("drain3");
-        group.throughput(Throughput::Elements(fanout_lines.len() as u64));
-        group.bench_function("train_fanout", |b| {
-            b.iter(|| train(black_box(&fanout_lines), Config::default()).unwrap());
-        });
-        group.finish();
-    }
-
-    let matcher = train(train_merge, Config::default()).unwrap();
-
-    {
-        let mut group = c.benchmark_group("drain3");
-        group.throughput(Throughput::Elements(merge_lines.len() as u64));
-        group.bench_function("match_into", |b| {
-            let mut scratch = Vec::with_capacity(16);
-            b.iter(|| {
-                let mut matched = 0usize;
-                for line in &merge_lines {
-                    let (_, ok) = matcher.match_into(line, &mut scratch);
-                    if ok {
-                        matched += 1;
-                    }
-                }
-                black_box(matched)
-            });
-        });
-        group.finish();
-    }
-
-    let miss_lines: Vec<String> = merge_lines
-        .iter()
-        .map(|l| format!("zzz-unknown {}", l))
-        .collect();
-    {
-        let mut group = c.benchmark_group("drain3");
-        group.throughput(Throughput::Elements(miss_lines.len() as u64));
-        group.bench_function("match_miss", |b| {
-            let mut scratch = Vec::with_capacity(16);
-            b.iter(|| {
-                let mut matched = 0usize;
-                for line in &miss_lines {
-                    let (_, ok) = matcher.match_into(line, &mut scratch);
-                    if ok {
-                        matched += 1;
-                    }
-                }
-                black_box(matched)
-            });
-        });
-        group.finish();
-    }
-
-    rng = Rng::new(99);
-    let mut big_lines = Vec::with_capacity(30_000);
-    for i in 0..30_000 {
-        let tc = 6 + i % 8;
-        let a = b'a' + ((i / 676) % 26) as u8;
-        let b = b'a' + ((i / 26) % 26) as u8;
-        let c = b'a' + (i % 26) as u8;
-        let host = format!("host{}{}{}", a as char, b as char, c as char);
-        let mut line = host;
-        for t in 1..tc {
-            line.push(' ');
-            match t % 4 {
-                0 => line.push_str(&format!("req-{}", rng.gen_range(10_000))),
-                1 => line.push_str("status"),
-                2 => line.push_str("ok"),
-                3 => line.push_str(&format!("code-{}", rng.gen_range(1000))),
-                _ => unreachable!(),
+/// Deterministic log-like lines from a small set of shapes.
+fn corpus(n: usize) -> Vec<String> {
+    let mut x: u64 = 0x9E37_79B9_7F4A_7C15;
+    let mut next = move || {
+        x ^= x << 13;
+        x ^= x >> 7;
+        x ^= x << 17;
+        x
+    };
+    let users = ["alice", "bob", "carol", "dave", "erin", "frank"];
+    let methods = ["GET", "POST", "PUT", "DELETE"];
+    (0..n)
+        .map(|_| {
+            let r = next();
+            let a = r % 1000;
+            let b = (r >> 10) % 256;
+            let u = users[(r >> 20) as usize % users.len()];
+            let m = methods[(r >> 30) as usize % methods.len()];
+            match r % 7 {
+                0 => format!("user {u} logged in from 10.0.{b}.{a} after {a} attempts"),
+                1 => format!("{m} /api/v1/items/{a} returned 200 in {b}ms"),
+                2 => format!("connection to db-{b} closed by peer"),
+                3 => format!("worker thread-{b} picked job {a:08x} from queue default"),
+                4 => format!("cache miss for key session:{u}:{a} size={b}"),
+                5 => format!("[{u}] payment {a} failed: card declined code={b}"),
+                _ => format!("kernel: eth{b} link up 1000 Mbps full duplex"),
             }
-        }
-        big_lines.push(line);
-    }
+        })
+        .collect()
+}
 
-    let matcher_big = train(&big_lines, Config::default()).unwrap();
-
-    {
-        let mut group = c.benchmark_group("drain3");
-        group.throughput(Throughput::Elements(big_lines.len() as u64));
-        group.bench_function("match_bigdict_hit", |b| {
-            let mut scratch = Vec::with_capacity(16);
-            b.iter(|| {
-                let mut matched = 0usize;
-                for line in &big_lines {
-                    let (_, ok) = matcher_big.match_into(line, &mut scratch);
-                    if ok {
-                        matched += 1;
-                    }
-                }
-                black_box(matched)
-            });
-        });
-        group.finish();
-    }
-
-    let big_miss: Vec<String> = big_lines
-        .iter()
-        .map(|l| format!("zzzzz-unknown {}", l))
-        .collect();
-    {
-        let mut group = c.benchmark_group("drain3");
-        group.throughput(Throughput::Elements(big_miss.len() as u64));
-        group.bench_function("match_bigdict_miss", |b| {
-            let mut scratch = Vec::with_capacity(16);
-            b.iter(|| {
-                let mut matched = 0usize;
-                for line in &big_miss {
-                    let (_, ok) = matcher_big.match_into(line, &mut scratch);
-                    if ok {
-                        matched += 1;
-                    }
-                }
-                black_box(matched)
-            });
-        });
-        group.finish();
-    }
-
-    {
-        let matcher_arc = Arc::new(train(train_merge, Config::default()).unwrap());
-        let lines_arc = Arc::new(merge_lines.clone());
-        let mut group = c.benchmark_group("concurrent_match");
-        for n_threads in [1usize, 2, 4] {
-            group.throughput(Throughput::Elements((n_threads * 1000) as u64));
-            group.bench_function(format!("{}t", n_threads), |b| {
-                b.iter(|| {
-                    let handles: Vec<_> = (0..n_threads)
-                        .map(|_| {
-                            let m = matcher_arc.clone();
-                            let lines = lines_arc.clone();
-                            thread::spawn(move || {
-                                let mut matched = 0usize;
-                                for line in lines.iter() {
-                                    if m.find(line).2 {
-                                        matched += 1;
-                                    }
-                                }
-                                black_box(matched)
-                            })
-                        })
-                        .collect();
-                    for h in handles {
-                        h.join().unwrap();
-                    }
-                });
-            });
-        }
-        group.finish();
+fn masked() -> Config {
+    Config {
+        masking: vec![
+            MaskingInstruction::new(r"\b\d{1,3}(\.\d{1,3}){3}\b", "<IP>"),
+            MaskingInstruction::new(r"\b[0-9a-f]{8,}\b", "<HEX>"),
+            MaskingInstruction::new(r"\b\d+\b", "<NUM>"),
+        ],
+        ..Config::default()
     }
 }
 
-criterion_group!(benches, bench_drain3);
+fn bench(c: &mut Criterion) {
+    let lines = corpus(100_000);
+    let mut g = c.benchmark_group("drain");
+    g.throughput(Throughput::Elements(lines.len() as u64));
+    g.sample_size(20);
+    for (name, cfg) in [("plain", Config::default()), ("masked", masked())] {
+        g.bench_with_input(BenchmarkId::new("train", name), &cfg, |b, cfg| {
+            b.iter(|| {
+                let mut d = Drain::new(cfg.clone()).unwrap();
+                for l in &lines {
+                    black_box(d.train(l));
+                }
+                d
+            })
+        });
+        let mut d = Drain::new(cfg.clone()).unwrap();
+        for l in &lines {
+            d.train(l);
+        }
+        g.bench_function(BenchmarkId::new("find", name), |b| {
+            b.iter(|| lines.iter().filter(|l| d.find(l).is_some()).count())
+        });
+        g.bench_function(BenchmarkId::new("parse", name), |b| {
+            b.iter(|| {
+                lines
+                    .iter()
+                    .filter_map(|l| d.parse(l))
+                    .map(|p| p.params.len())
+                    .sum::<usize>()
+            })
+        });
+    }
+    g.finish();
+}
+
+criterion_group!(benches, bench);
 criterion_main!(benches);
