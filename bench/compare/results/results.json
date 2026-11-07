@@ -1,0 +1,1902 @@
+{
+ "accuracy": {
+  "axiomhq": {
+   "Android": {
+    "ga": 0.8575,
+    "pa": 0.531,
+    "same_as_drain3": false,
+    "seconds": 0.040280167013406754,
+    "templates": 163
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.037443292094394565,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": false,
+    "seconds": 0.036015833960846066,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": false,
+    "seconds": 0.1081944169709459,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.032889833906665444,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.0328832499217242,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.7775,
+    "pa": 0.2305,
+    "same_as_drain3": false,
+    "seconds": 2.880906334030442,
+    "templates": 310
+   },
+   "Linux": {
+    "ga": 0.4215,
+    "pa": 0.172,
+    "same_as_drain3": false,
+    "seconds": 0.03750533296260983,
+    "templates": 113
+   },
+   "Mac": {
+    "ga": 0.7855,
+    "pa": 0.2175,
+    "same_as_drain3": false,
+    "seconds": 0.04439458390697837,
+    "templates": 391
+   },
+   "OpenSSH": {
+    "ga": 0.6085,
+    "pa": 0.5065,
+    "same_as_drain3": false,
+    "seconds": 0.031358374981209636,
+    "templates": 27
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": false,
+    "seconds": 0.038373666000552475,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": true,
+    "seconds": 0.039209250011481345,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.038617791957221925,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 3.4580004999879748,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.034009457915090024,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.03503612498752773,
+    "templates": 46
+   }
+  },
+  "drain-java": {
+   "Android": {
+    "ga": 0.8565,
+    "pa": 0.5305,
+    "same_as_drain3": true,
+    "seconds": 0.30829112499486655,
+    "templates": 164
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.18922270799521357,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.21935216698329896,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": false,
+    "seconds": 0.29616349993739277,
+    "templates": 15
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.23851079097948968,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.39172516600228846,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.78,
+    "pa": 0.2305,
+    "same_as_drain3": true,
+    "seconds": 0.24435233301483095,
+    "templates": 312
+   },
+   "Linux": {
+    "ga": 0.876,
+    "pa": 0.172,
+    "same_as_drain3": true,
+    "seconds": 0.3944179159589112,
+    "templates": 112
+   },
+   "Mac": {
+    "ga": 0.7865,
+    "pa": 0.2175,
+    "same_as_drain3": true,
+    "seconds": 0.2065216249320656,
+    "templates": 394
+   },
+   "OpenSSH": {
+    "ga": 0.789,
+    "pa": 0.508,
+    "same_as_drain3": true,
+    "seconds": 0.24637470801826566,
+    "templates": 24
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.25246141594834626,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": true,
+    "seconds": 0.27466954197734594,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.2997386249480769,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.24441379203926772,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.3530656659277156,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.2883749579777941,
+    "templates": 46
+   }
+  },
+  "drain-rs": {
+   "Android": {
+    "ga": 0.8365,
+    "pa": 0.556,
+    "same_as_drain3": false,
+    "seconds": 0.015056500094942749,
+    "templates": 182
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.0,
+    "same_as_drain3": false,
+    "seconds": 0.009938042028807104,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.964,
+    "pa": 0.082,
+    "same_as_drain3": false,
+    "seconds": 0.01179033296648413,
+    "templates": 109
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.124,
+    "same_as_drain3": false,
+    "seconds": 0.31006387504749,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.9,
+    "pa": 0.6315,
+    "same_as_drain3": false,
+    "seconds": 0.008816874935291708,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9545,
+    "pa": 0.0835,
+    "same_as_drain3": false,
+    "seconds": 0.012706917012110353,
+    "templates": 102
+   },
+   "HealthApp": {
+    "ga": 0.8625,
+    "pa": 0.1225,
+    "same_as_drain3": false,
+    "seconds": 0.010957624996080995,
+    "templates": 314
+   },
+   "Linux": {
+    "ga": 0.4215,
+    "pa": 0.111,
+    "same_as_drain3": false,
+    "seconds": 0.014549665967933834,
+    "templates": 119
+   },
+   "Mac": {
+    "ga": 0.7865,
+    "pa": 0.1525,
+    "same_as_drain3": false,
+    "seconds": 0.019554374972358346,
+    "templates": 393
+   },
+   "OpenSSH": {
+    "ga": 0.6085,
+    "pa": 0.1325,
+    "same_as_drain3": false,
+    "seconds": 0.01243520900607109,
+    "templates": 74
+   },
+   "OpenStack": {
+    "ga": 0.7215,
+    "pa": 0.0185,
+    "same_as_drain3": false,
+    "seconds": 0.016461083898320794,
+    "templates": 383
+   },
+   "Proxifier": {
+    "ga": 0.0255,
+    "pa": 0.494,
+    "same_as_drain3": false,
+    "seconds": 0.014133083052001894,
+    "templates": 10
+   },
+   "Spark": {
+    "ga": 0.922,
+    "pa": 0.004,
+    "same_as_drain3": false,
+    "seconds": 0.012344958959147334,
+    "templates": 30
+   },
+   "Thunderbird": {
+    "ga": 0.95,
+    "pa": 0.027,
+    "same_as_drain3": false,
+    "seconds": 0.025120833073742688,
+    "templates": 197
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.1525,
+    "same_as_drain3": false,
+    "seconds": 0.016592084080912173,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.4515,
+    "same_as_drain3": false,
+    "seconds": 0.011055249953642488,
+    "templates": 49
+   }
+  },
+  "drain3": {
+   "Android": {
+    "ga": 0.8565,
+    "pa": 0.5305,
+    "same_as_drain3": true,
+    "seconds": 0.012552125030197203,
+    "templates": 164
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.012868916965089738,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.014055041945539415,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": true,
+    "seconds": 0.026596790994517505,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.03069387504365295,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.02080883306916803,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.78,
+    "pa": 0.2305,
+    "same_as_drain3": true,
+    "seconds": 0.024716375046409667,
+    "templates": 312
+   },
+   "Linux": {
+    "ga": 0.876,
+    "pa": 0.172,
+    "same_as_drain3": true,
+    "seconds": 0.011854082928039134,
+    "templates": 112
+   },
+   "Mac": {
+    "ga": 0.7865,
+    "pa": 0.2175,
+    "same_as_drain3": true,
+    "seconds": 0.017124417005106807,
+    "templates": 394
+   },
+   "OpenSSH": {
+    "ga": 0.789,
+    "pa": 0.508,
+    "same_as_drain3": true,
+    "seconds": 0.011202209047041833,
+    "templates": 24
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.014041957911103964,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": true,
+    "seconds": 0.01228329201694578,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.013690583989955485,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.01463470805902034,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.0189709160476923,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.020642416086047888,
+    "templates": 46
+   }
+  },
+  "drain3-0.3": {
+   "Android": {
+    "ga": 0.8575,
+    "pa": 0.531,
+    "same_as_drain3": false,
+    "seconds": 0.01021820807363838,
+    "templates": 163
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.007217708975076675,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.008377708029001951,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": true,
+    "seconds": 0.35593454097397625,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.006796791101805866,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.008838458103127778,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.7775,
+    "pa": 0.2305,
+    "same_as_drain3": false,
+    "seconds": 0.008716749958693981,
+    "templates": 310
+   },
+   "Linux": {
+    "ga": 0.4215,
+    "pa": 0.172,
+    "same_as_drain3": false,
+    "seconds": 0.009904708014801145,
+    "templates": 113
+   },
+   "Mac": {
+    "ga": 0.7855,
+    "pa": 0.2175,
+    "same_as_drain3": false,
+    "seconds": 0.014269958017393947,
+    "templates": 391
+   },
+   "OpenSSH": {
+    "ga": 0.6085,
+    "pa": 0.5065,
+    "same_as_drain3": false,
+    "seconds": 0.009407000034116209,
+    "templates": 27
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.011310125002637506,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": true,
+    "seconds": 0.009293750044889748,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.008083833032287657,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.018384417053312063,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.011433874955400825,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.008489333093166351,
+    "templates": 46
+   }
+  },
+  "drain3-js": {
+   "Android": {
+    "ga": 0.4485,
+    "pa": 0.263,
+    "same_as_drain3": false,
+    "seconds": 0.07131408294662833,
+    "templates": 111
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.56,
+    "same_as_drain3": false,
+    "seconds": 0.05898004095070064,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.8525,
+    "pa": 0.32,
+    "same_as_drain3": false,
+    "seconds": 0.05916829197667539,
+    "templates": 99
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": false,
+    "seconds": 0.05804095801431686,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.642,
+    "same_as_drain3": false,
+    "seconds": 0.052915083011612296,
+    "templates": 44
+   },
+   "Hadoop": {
+    "ga": 0.946,
+    "pa": 0.585,
+    "same_as_drain3": false,
+    "seconds": 0.05661629105452448,
+    "templates": 93
+   },
+   "HealthApp": {
+    "ga": 0.602,
+    "pa": 0.219,
+    "same_as_drain3": false,
+    "seconds": 0.058384542004205287,
+    "templates": 48
+   },
+   "Linux": {
+    "ga": 0.8585,
+    "pa": 0.1745,
+    "same_as_drain3": false,
+    "seconds": 0.06663441704586148,
+    "templates": 98
+   },
+   "Mac": {
+    "ga": 0.8625,
+    "pa": 0.2795,
+    "same_as_drain3": false,
+    "seconds": 0.08533358306158334,
+    "templates": 308
+   },
+   "OpenSSH": {
+    "ga": 0.789,
+    "pa": 0.2505,
+    "same_as_drain3": false,
+    "seconds": 0.06042079103644937,
+    "templates": 24
+   },
+   "OpenStack": {
+    "ga": 0.2385,
+    "pa": 0.0185,
+    "same_as_drain3": false,
+    "seconds": 0.0812777919927612,
+    "templates": 69
+   },
+   "Proxifier": {
+    "ga": 0.0255,
+    "pa": 0.0255,
+    "same_as_drain3": false,
+    "seconds": 0.06395637500099838,
+    "templates": 8
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.3985,
+    "same_as_drain3": false,
+    "seconds": 0.05431687494274229,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.922,
+    "pa": 0.0375,
+    "same_as_drain3": false,
+    "seconds": 0.06839333300013095,
+    "templates": 108
+   },
+   "Windows": {
+    "ga": 0.6915,
+    "pa": 0.1585,
+    "same_as_drain3": false,
+    "seconds": 0.06546704098582268,
+    "templates": 46
+   },
+   "Zookeeper": {
+    "ga": 0.9625,
+    "pa": 0.5,
+    "same_as_drain3": false,
+    "seconds": 0.05681812507100403,
+    "templates": 42
+   }
+  },
+  "faceair": {
+   "Android": {
+    "ga": 0.8575,
+    "pa": 0.531,
+    "same_as_drain3": false,
+    "seconds": 0.014211166999302804,
+    "templates": 163
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.010641583008691669,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.01092266698833555,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": true,
+    "seconds": 0.42310016602277756,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.010158208082430065,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.01131645799614489,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.78,
+    "pa": 0.2305,
+    "same_as_drain3": true,
+    "seconds": 0.014628042001277208,
+    "templates": 312
+   },
+   "Linux": {
+    "ga": 0.4215,
+    "pa": 0.172,
+    "same_as_drain3": false,
+    "seconds": 0.012939457898028195,
+    "templates": 113
+   },
+   "Mac": {
+    "ga": 0.7855,
+    "pa": 0.2175,
+    "same_as_drain3": false,
+    "seconds": 0.017779499990865588,
+    "templates": 391
+   },
+   "OpenSSH": {
+    "ga": 0.6085,
+    "pa": 0.5065,
+    "same_as_drain3": false,
+    "seconds": 0.011115040979348123,
+    "templates": 27
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.01412295806221664,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": true,
+    "seconds": 0.01301695907022804,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.011240042047575116,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.021661374950781465,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.015257625025697052,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.010605292045511305,
+    "templates": 46
+   }
+  },
+  "jaeyo": {
+   "Android": {
+    "ga": 0.8575,
+    "pa": 0.531,
+    "same_as_drain3": false,
+    "seconds": 0.011471792007796466,
+    "templates": 163
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.010149541078135371,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.009873583912849426,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": true,
+    "seconds": 0.010370792006142437,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.009194000042043626,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.01054283301346004,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.78,
+    "pa": 0.2305,
+    "same_as_drain3": true,
+    "seconds": 0.01410425000358373,
+    "templates": 312
+   },
+   "Linux": {
+    "ga": 0.4215,
+    "pa": 0.172,
+    "same_as_drain3": false,
+    "seconds": 0.011755665997043252,
+    "templates": 113
+   },
+   "Mac": {
+    "ga": 0.7855,
+    "pa": 0.2175,
+    "same_as_drain3": false,
+    "seconds": 0.01700291596353054,
+    "templates": 391
+   },
+   "OpenSSH": {
+    "ga": 0.6085,
+    "pa": 0.5065,
+    "same_as_drain3": false,
+    "seconds": 0.009963999968022108,
+    "templates": 27
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.012458916986361146,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": true,
+    "seconds": 0.011741583002731204,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.009892540983855724,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.07186483300756663,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.01442350004799664,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.009368833038024604,
+    "templates": 46
+   }
+  },
+  "kloudmate": {
+   "Android": {
+    "ga": 0.8565,
+    "pa": 0.5305,
+    "same_as_drain3": true,
+    "seconds": 0.012000667047686875,
+    "templates": 164
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.008796000038273633,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.009556791977956891,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": true,
+    "seconds": 0.009482166962698102,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.008665708010084927,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": false,
+    "seconds": 0.010544874938204885,
+    "templates": 104
+   },
+   "HealthApp": {
+    "ga": 0.78,
+    "pa": 0.2305,
+    "same_as_drain3": true,
+    "seconds": 0.011557582998648286,
+    "templates": 312
+   },
+   "Linux": {
+    "ga": 0.876,
+    "pa": 0.172,
+    "same_as_drain3": true,
+    "seconds": 0.011001334059983492,
+    "templates": 112
+   },
+   "Mac": {
+    "ga": 0.7815,
+    "pa": 0.2175,
+    "same_as_drain3": false,
+    "seconds": 0.01686424994841218,
+    "templates": 394
+   },
+   "OpenSSH": {
+    "ga": 0.789,
+    "pa": 0.508,
+    "same_as_drain3": true,
+    "seconds": 0.009637625073082745,
+    "templates": 24
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.012340915971435606,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": false,
+    "seconds": 0.010883582988753915,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.00964412500616163,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.027421209029853344,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.013580125058069825,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.009099540999159217,
+    "templates": 46
+   }
+  },
+  "logdrain": {
+   "Android": {
+    "ga": 0.8365,
+    "pa": 0.552,
+    "same_as_drain3": false,
+    "seconds": 0.009299083962105215,
+    "templates": 182
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.006363750086165965,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.8525,
+    "pa": 0.2785,
+    "same_as_drain3": false,
+    "seconds": 0.00729079102165997,
+    "templates": 157
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": false,
+    "seconds": 0.33686662500258535,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.8975,
+    "pa": 0.654,
+    "same_as_drain3": false,
+    "seconds": 0.006369084003381431,
+    "templates": 51
+   },
+   "Hadoop": {
+    "ga": 0.9235,
+    "pa": 0.501,
+    "same_as_drain3": false,
+    "seconds": 0.007443416980095208,
+    "templates": 159
+   },
+   "HealthApp": {
+    "ga": 0.478,
+    "pa": 0.313,
+    "same_as_drain3": false,
+    "seconds": 0.008583458024077117,
+    "templates": 655
+   },
+   "Linux": {
+    "ga": 0.4175,
+    "pa": 0.172,
+    "same_as_drain3": false,
+    "seconds": 0.008990791975520551,
+    "templates": 129
+   },
+   "Mac": {
+    "ga": 0.588,
+    "pa": 0.2255,
+    "same_as_drain3": false,
+    "seconds": 0.013146375073119998,
+    "templates": 747
+   },
+   "OpenSSH": {
+    "ga": 0.7325,
+    "pa": 0.4565,
+    "same_as_drain3": false,
+    "seconds": 0.0073530839290469885,
+    "templates": 76
+   },
+   "OpenStack": {
+    "ga": 0.7215,
+    "pa": 0.0185,
+    "same_as_drain3": false,
+    "seconds": 0.010203666985034943,
+    "templates": 383
+   },
+   "Proxifier": {
+    "ga": 0.0255,
+    "pa": 0.0255,
+    "same_as_drain3": false,
+    "seconds": 0.008120124926790595,
+    "templates": 10
+   },
+   "Spark": {
+    "ga": 0.8695,
+    "pa": 0.3445,
+    "same_as_drain3": false,
+    "seconds": 0.007760999957099557,
+    "templates": 281
+   },
+   "Thunderbird": {
+    "ga": 0.93,
+    "pa": 0.039,
+    "same_as_drain3": false,
+    "seconds": 0.02759224991314113,
+    "templates": 229
+   },
+   "Windows": {
+    "ga": 0.687,
+    "pa": 0.1565,
+    "same_as_drain3": false,
+    "seconds": 0.011751541984267533,
+    "templates": 668
+   },
+   "Zookeeper": {
+    "ga": 0.9655,
+    "pa": 0.496,
+    "same_as_drain3": false,
+    "seconds": 0.006948957918211818,
+    "templates": 52
+   }
+  },
+  "logpai": {
+   "Android": {
+    "ga": 0.8565,
+    "pa": 0.5305,
+    "same_as_drain3": true,
+    "seconds": 0.1804866250604391,
+    "templates": 164
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.2019907080102712,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.2266987080220133,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": true,
+    "seconds": 0.16813516698312014,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.20365008304361254,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.1683734580874443,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.78,
+    "pa": 0.2305,
+    "same_as_drain3": true,
+    "seconds": 0.20477950002532452,
+    "templates": 312
+   },
+   "Linux": {
+    "ga": 0.876,
+    "pa": 0.172,
+    "same_as_drain3": true,
+    "seconds": 0.1613224579486996,
+    "templates": 112
+   },
+   "Mac": {
+    "ga": 0.7865,
+    "pa": 0.2175,
+    "same_as_drain3": true,
+    "seconds": 0.17717662500217557,
+    "templates": 394
+   },
+   "OpenSSH": {
+    "ga": 0.789,
+    "pa": 0.508,
+    "same_as_drain3": true,
+    "seconds": 0.16009279200807214,
+    "templates": 24
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.15979374991729856,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.5265,
+    "pa": 0.5035,
+    "same_as_drain3": true,
+    "seconds": 0.1903044170467183,
+    "templates": 18
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.25229729199782014,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.31010504195000976,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.156312583014369,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.15793629200197756,
+    "templates": 46
+   }
+  },
+  "palanqu": {
+   "Android": {
+    "ga": 0.8565,
+    "pa": 0.5305,
+    "same_as_drain3": true,
+    "seconds": 0.012917541083879769,
+    "templates": 164
+   },
+   "Apache": {
+    "ga": 1.0,
+    "pa": 0.6935,
+    "same_as_drain3": true,
+    "seconds": 0.00995500001590699,
+    "templates": 6
+   },
+   "BGL": {
+    "ga": 0.9625,
+    "pa": 0.3435,
+    "same_as_drain3": true,
+    "seconds": 0.010752541944384575,
+    "templates": 108
+   },
+   "HDFS": {
+    "ga": 0.9975,
+    "pa": 0.6255,
+    "same_as_drain3": false,
+    "seconds": 0.010306500014849007,
+    "templates": 16
+   },
+   "HPC": {
+    "ga": 0.887,
+    "pa": 0.6355,
+    "same_as_drain3": true,
+    "seconds": 0.00947966706007719,
+    "templates": 47
+   },
+   "Hadoop": {
+    "ga": 0.9475,
+    "pa": 0.5135,
+    "same_as_drain3": true,
+    "seconds": 0.011389416991733015,
+    "templates": 103
+   },
+   "HealthApp": {
+    "ga": 0.78,
+    "pa": 0.2305,
+    "same_as_drain3": true,
+    "seconds": 0.014620667090639472,
+    "templates": 312
+   },
+   "Linux": {
+    "ga": 0.876,
+    "pa": 0.172,
+    "same_as_drain3": true,
+    "seconds": 0.012458333047106862,
+    "templates": 112
+   },
+   "Mac": {
+    "ga": 0.7825,
+    "pa": 0.2175,
+    "same_as_drain3": false,
+    "seconds": 0.02185337501578033,
+    "templates": 392
+   },
+   "OpenSSH": {
+    "ga": 0.789,
+    "pa": 0.508,
+    "same_as_drain3": true,
+    "seconds": 0.010541166993789375,
+    "templates": 24
+   },
+   "OpenStack": {
+    "ga": 0.7325,
+    "pa": 0.0185,
+    "same_as_drain3": true,
+    "seconds": 0.016418042010627687,
+    "templates": 299
+   },
+   "Proxifier": {
+    "ga": 0.0255,
+    "pa": 0.0255,
+    "same_as_drain3": false,
+    "seconds": 0.010645207948982716,
+    "templates": 9
+   },
+   "Spark": {
+    "ga": 0.92,
+    "pa": 0.382,
+    "same_as_drain3": true,
+    "seconds": 0.01036266703158617,
+    "templates": 29
+   },
+   "Thunderbird": {
+    "ga": 0.955,
+    "pa": 0.0465,
+    "same_as_drain3": true,
+    "seconds": 0.032488540979102254,
+    "templates": 182
+   },
+   "Windows": {
+    "ga": 0.997,
+    "pa": 0.462,
+    "same_as_drain3": true,
+    "seconds": 0.01515187497716397,
+    "templates": 53
+   },
+   "Zookeeper": {
+    "ga": 0.9665,
+    "pa": 0.497,
+    "same_as_drain3": true,
+    "seconds": 0.009992708102799952,
+    "templates": 46
+   }
+  }
+ },
+ "machine": {
+  "cpu": "Apple M4",
+  "date": "2026-11-08",
+  "go": "go version go1.27.3 darwin/arm64",
+  "java": "openjdk version \"21.0.13\" 2026-10-20 LTS",
+  "memory_gib": 24,
+  "node": "v26.13.0",
+  "os": "Darwin 27.0.1",
+  "python": "Python 3.12.12",
+  "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)"
+ },
+ "memory": {
+  "axiomhq": {
+   "batch": true,
+   "clusters": 842,
+   "impl": "axiomhq/drain3",
+   "lines": 4747963,
+   "rss_base": 1499725824,
+   "rss_peak": 1548091392
+  },
+  "drain-java": {
+   "clusters": 842,
+   "impl": "bric3/drain-java",
+   "lines": 4747963,
+   "rss_base": 44220416,
+   "rss_peak": 306610176,
+   "sampled": true
+  },
+  "drain-rs": {
+   "clusters": 538,
+   "impl": "drain-rs",
+   "lines": 4747963,
+   "rss_base": 1867776,
+   "rss_peak": 3276800
+  },
+  "drain3": {
+   "clusters": 842,
+   "impl": "drain3",
+   "lines": 4747963,
+   "rss_base": 2064384,
+   "rss_peak": 3506176
+  },
+  "drain3-0.3": {
+   "clusters": 842,
+   "impl": "drain3 0.3.0",
+   "lines": 4747963,
+   "rss_base": 2080768,
+   "rss_peak": 4456448
+  },
+  "drain3-js": {
+   "clusters": 110,
+   "impl": "drain3-js",
+   "lines": 4747963,
+   "rss_base": 54935552,
+   "rss_peak": 212533248
+  },
+  "faceair": {
+   "clusters": 842,
+   "impl": "faceair/drain",
+   "lines": 4747963,
+   "rss_base": 9781248,
+   "rss_peak": 21757952
+  },
+  "jaeyo": {
+   "clusters": 842,
+   "impl": "Jaeyo/go-drain3",
+   "lines": 4747963,
+   "rss_base": 9928704,
+   "rss_peak": 20955136
+  },
+  "kloudmate": {
+   "clusters": 881,
+   "impl": "kloudmate/drain3",
+   "lines": 4747963,
+   "rss_base": 10108928,
+   "rss_peak": 20643840
+  },
+  "logdrain": {
+   "clusters": 119,
+   "impl": "logdrain",
+   "lines": 4747963,
+   "rss_base": 1933312,
+   "rss_peak": 2605056
+  },
+  "logpai": {
+   "clusters": 842,
+   "impl": "logpai/Drain3",
+   "lines": 4747963,
+   "rss_base": 24887296,
+   "rss_peak": 25542656
+  },
+  "palanqu": {
+   "clusters": 842,
+   "impl": "PalanQu/LoggingDrain",
+   "lines": 4747963,
+   "rss_base": 9945088,
+   "rss_peak": 21102592
+  }
+ },
+ "throughput": {
+  "axiomhq": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 3.950685417,
+   "matched": 4747963,
+   "rss_load": 1499774976,
+   "rss_peak": 6012010496,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 4.6,
+     "match_s": 8.856583708,
+     "train_s": 2.805957667
+    },
+    {
+     "load": 5.5,
+     "match_s": 8.080453,
+     "train_s": 2.8224679999999998
+    },
+    {
+     "load": 5.5,
+     "match_s": 3.950685417,
+     "train_s": 2.8799062920000003
+    },
+    {
+     "load": 5.8,
+     "match_s": 7.9581529589999995,
+     "train_s": 2.83160375
+    },
+    {
+     "load": 5.7,
+     "match_s": 8.370225084,
+     "train_s": 2.8227561249999997
+    }
+   ],
+   "train_s": 2.805957667,
+   "version": "d1ca3e8 (2026-07-21)"
+  },
+  "drain-java": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 18.982483,
+   "matched": 4747963,
+   "rss_load": 2889433088,
+   "rss_peak": 6637420544,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 4.0,
+     "match_s": 19.880347,
+     "train_s": 11.523977
+    },
+    {
+     "load": 3.9,
+     "match_s": 19.298754,
+     "train_s": 10.814262
+    },
+    {
+     "load": 3.3,
+     "match_s": 18.982483,
+     "train_s": 10.807993
+    },
+    {
+     "load": 3.7,
+     "match_s": 19.318151,
+     "train_s": 10.844054
+    },
+    {
+     "load": 3.0,
+     "match_s": 19.956671,
+     "train_s": 11.77705
+    }
+   ],
+   "train_s": 10.807993,
+   "version": "dbbc2b9 (2026-10-27)"
+  },
+  "drain-rs": {
+   "clusters": 538,
+   "lines": 4747963,
+   "match_s": 4.126205541,
+   "matched": 0,
+   "rss_load": 1658961920,
+   "rss_peak": 1660305408,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 2.6,
+     "match_s": 4.180538292,
+     "train_s": 10.713576708
+    },
+    {
+     "load": 3.3,
+     "match_s": 4.168305875,
+     "train_s": 10.486186875
+    },
+    {
+     "load": 3.5,
+     "match_s": 4.147907125,
+     "train_s": 10.768574542
+    },
+    {
+     "load": 3.4,
+     "match_s": 4.126205541,
+     "train_s": 10.547723084
+    },
+    {
+     "load": 4.1,
+     "match_s": 4.192028542,
+     "train_s": 10.783513792
+    }
+   ],
+   "train_s": 10.486186875,
+   "version": "0.3.0"
+  },
+  "drain3": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 1.94403425,
+   "matched": 4747963,
+   "rss_load": 1659158528,
+   "rss_peak": 1660387328,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 5.7,
+     "match_s": 1.94403425,
+     "train_s": 2.194047667
+    },
+    {
+     "load": 5.6,
+     "match_s": 1.9632716669999999,
+     "train_s": 2.118398833
+    },
+    {
+     "load": 5.5,
+     "match_s": 1.953770167,
+     "train_s": 2.191114083
+    },
+    {
+     "load": 5.3,
+     "match_s": 1.953918041,
+     "train_s": 2.131408292
+    },
+    {
+     "load": 5.0,
+     "match_s": 1.9498084169999998,
+     "train_s": 2.124570458
+    }
+   ],
+   "train_s": 2.118398833,
+   "version": "0.4.0"
+  },
+  "drain3-0.3": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 4.546140958,
+   "matched": 4747963,
+   "rss_load": 1659142144,
+   "rss_peak": 1661943808,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 4.1,
+     "match_s": 4.583666625,
+     "train_s": 7.266769
+    },
+    {
+     "load": 4.0,
+     "match_s": 4.578201167,
+     "train_s": 7.30356275
+    },
+    {
+     "load": 3.7,
+     "match_s": 4.579536292,
+     "train_s": 7.256743708
+    },
+    {
+     "load": 3.3,
+     "match_s": 4.588343958,
+     "train_s": 7.334354584
+    },
+    {
+     "load": 2.8,
+     "match_s": 4.546140958,
+     "train_s": 7.269747792
+    }
+   ],
+   "train_s": 7.256743708,
+   "version": "0.3.0"
+  },
+  "drain3-js": {
+   "clusters": 110,
+   "lines": 4747963,
+   "match_s": null,
+   "matched": null,
+   "rss_load": 1788477440,
+   "rss_peak": 1941061632,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 4.9,
+     "match_s": null,
+     "train_s": 3.9595214999999997
+    },
+    {
+     "load": 4.8,
+     "match_s": null,
+     "train_s": 3.844612166
+    },
+    {
+     "load": 4.5,
+     "match_s": null,
+     "train_s": 3.839851958
+    },
+    {
+     "load": 4.3,
+     "match_s": null,
+     "train_s": 3.7866844160000004
+    },
+    {
+     "load": 4.1,
+     "match_s": null,
+     "train_s": 3.849977417
+    }
+   ],
+   "train_s": 3.7866844160000004,
+   "version": "1.1.0"
+  },
+  "faceair": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 47.217322709,
+   "matched": 4747963,
+   "rss_load": 1499627520,
+   "rss_peak": 1711603712,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 3.2,
+     "match_s": 48.919636083,
+     "train_s": 21.847342667
+    },
+    {
+     "load": 5.9,
+     "match_s": 60.897018875,
+     "train_s": 26.97578625
+    },
+    {
+     "load": 5.5,
+     "match_s": 51.670683334,
+     "train_s": 24.556889375
+    },
+    {
+     "load": 5.7,
+     "match_s": 47.625897875,
+     "train_s": 20.204141292
+    },
+    {
+     "load": 4.1,
+     "match_s": 47.217322709,
+     "train_s": 20.893365166
+    }
+   ],
+   "train_s": 20.204141292,
+   "version": "bcc5288 (2022-02-27)"
+  },
+  "jaeyo": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 34.581515458,
+   "matched": 4747963,
+   "rss_load": 1499660288,
+   "rss_peak": 1681342464,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 2.9,
+     "match_s": 35.15005425,
+     "train_s": 15.4662665
+    },
+    {
+     "load": 3.1,
+     "match_s": 34.77009625,
+     "train_s": 15.172186084
+    },
+    {
+     "load": 3.7,
+     "match_s": 34.581515458,
+     "train_s": 15.410118125
+    },
+    {
+     "load": 5.0,
+     "match_s": 34.767935,
+     "train_s": 15.261932875
+    },
+    {
+     "load": 3.9,
+     "match_s": 34.7331365,
+     "train_s": 15.1900395
+    }
+   ],
+   "train_s": 15.172186084,
+   "version": "v0.1.2"
+  },
+  "kloudmate": {
+   "clusters": 881,
+   "lines": 4747963,
+   "match_s": 31.310025375,
+   "matched": 4747963,
+   "rss_load": 1499676672,
+   "rss_peak": 1684684800,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 4.2,
+     "match_s": 31.422902209,
+     "train_s": 14.09756775
+    },
+    {
+     "load": 4.2,
+     "match_s": 33.417025792,
+     "train_s": 14.024211208
+    },
+    {
+     "load": 3.7,
+     "match_s": 66.444781292,
+     "train_s": 29.679762083
+    },
+    {
+     "load": 5.4,
+     "match_s": 31.548187041,
+     "train_s": 15.189502667
+    },
+    {
+     "load": 3.7,
+     "match_s": 31.310025375,
+     "train_s": 14.064434958
+    }
+   ],
+   "train_s": 14.024211208,
+   "version": "bc42b50 (2026-03-04)"
+  },
+  "logdrain": {
+   "clusters": 119,
+   "lines": 4747963,
+   "match_s": 3.2035765,
+   "matched": 4747963,
+   "rss_load": 1658994688,
+   "rss_peak": 1659666432,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 5.3,
+     "match_s": 3.207909917,
+     "train_s": 3.784399167
+    },
+    {
+     "load": 5.0,
+     "match_s": 3.214805375,
+     "train_s": 3.7956425
+    },
+    {
+     "load": 4.8,
+     "match_s": 3.248079458,
+     "train_s": 3.792222375
+    },
+    {
+     "load": 4.6,
+     "match_s": 3.238123708,
+     "train_s": 3.797986459
+    },
+    {
+     "load": 4.3,
+     "match_s": 3.2035765,
+     "train_s": 3.791587667
+    }
+   ],
+   "train_s": 3.784399167,
+   "version": "0.3.2"
+  },
+  "logpai": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 491.8078248340171,
+   "matched": 4747963,
+   "rss_load": 2576089088,
+   "rss_peak": 3101278208,
+   "runs": 1,
+   "train_s": 179.10518354095984,
+   "version": "0.9.11"
+  },
+  "palanqu": {
+   "clusters": 842,
+   "lines": 4747963,
+   "match_s": 20.846524958,
+   "matched": 4747963,
+   "rss_load": 1499594752,
+   "rss_peak": 2436022272,
+   "runs": 5,
+   "samples": [
+    {
+     "load": 3.1,
+     "match_s": 20.846524958,
+     "train_s": 16.152424917
+    },
+    {
+     "load": 3.6,
+     "match_s": 21.464241083,
+     "train_s": 16.683468334
+    },
+    {
+     "load": 3.1,
+     "match_s": 21.496940459,
+     "train_s": 16.360935541
+    },
+    {
+     "load": 3.1,
+     "match_s": 21.2312705,
+     "train_s": 16.218890416
+    },
+    {
+     "load": 2.9,
+     "match_s": 21.04183825,
+     "train_s": 16.437898125
+    }
+   ],
+   "train_s": 16.152424917,
+   "version": "a719de8 (2024-10-23)"
+  }
+ }
+}

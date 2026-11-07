@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="362" font-family="system-ui,sans-serif" font-size="13">
+<rect width="760" height="362" fill="white"/>
+<text x="210" y="22" font-weight="600">Training throughput, BGL 4.7M lines (million lines/s)</text>
+<text x="202" y="52" text-anchor="end">drain3 (this crate)</text>
+<rect x="210" y="40" width="440.0" height="18" fill="#d9480f" rx="2"/>
+<text x="656.0" y="52">2.24 M/s</text>
+<text x="202" y="78" text-anchor="end">axiomhq/drain3</text>
+<rect x="210" y="66" width="332.2" height="18" fill="#868e96" rx="2"/>
+<text x="548.2" y="78">1.69 M/s</text>
+<text x="202" y="104" text-anchor="end">vnvo/logdrain</text>
+<rect x="210" y="92" width="246.3" height="18" fill="#868e96" rx="2"/>
+<text x="462.3" y="104">1.25 M/s</text>
+<text x="202" y="130" text-anchor="end">drain3-js</text>
+<rect x="210" y="118" width="246.2" height="18" fill="#868e96" rx="2"/>
+<text x="462.2" y="130">1.25 M/s</text>
+<text x="202" y="156" text-anchor="end">drain3 0.3.0</text>
+<rect x="210" y="144" width="128.4" height="18" fill="#868e96" rx="2"/>
+<text x="344.4" y="156">0.65 M/s</text>
+<text x="202" y="182" text-anchor="end">benwtrent/drain-rs</text>
+<rect x="210" y="170" width="88.9" height="18" fill="#868e96" rx="2"/>
+<text x="304.9" y="182">0.45 M/s</text>
+<text x="202" y="208" text-anchor="end">bric3/drain-java</text>
+<rect x="210" y="196" width="86.2" height="18" fill="#868e96" rx="2"/>
+<text x="302.2" y="208">0.44 M/s</text>
+<text x="202" y="234" text-anchor="end">kloudmate/drain3</text>
+<rect x="210" y="222" width="66.5" height="18" fill="#868e96" rx="2"/>
+<text x="282.5" y="234">0.34 M/s</text>
+<text x="202" y="260" text-anchor="end">Jaeyo/go-drain3</text>
+<rect x="210" y="248" width="61.4" height="18" fill="#868e96" rx="2"/>
+<text x="277.4" y="260">0.31 M/s</text>
+<text x="202" y="286" text-anchor="end">PalanQu/LoggingDrain</text>
+<rect x="210" y="274" width="57.7" height="18" fill="#868e96" rx="2"/>
+<text x="273.7" y="286">0.29 M/s</text>
+<text x="202" y="312" text-anchor="end">faceair/drain</text>
+<rect x="210" y="300" width="46.1" height="18" fill="#868e96" rx="2"/>
+<text x="262.1" y="312">0.23 M/s</text>
+<text x="202" y="338" text-anchor="end">logpai/Drain3</text>
+<rect x="210" y="326" width="5.2" height="18" fill="#868e96" rx="2"/>
+<text x="221.2" y="338">0.03 M/s</text>
+</svg>

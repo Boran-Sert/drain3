@@ -1,0 +1,20 @@
+[package]
+name = "drain-compare"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+drain3 = { path = "../../../.." }
+drain3_030 = { package = "drain3", version = "=0.3.0" }
+libc = "0.2"
+serde_json = "1"
+drain-rs = "=0.3.0"
+logdrain = "=0.3.2"
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+debug = 1
