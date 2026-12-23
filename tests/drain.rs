@@ -506,3 +506,15 @@ fn serde_json_roundtrip() {
     assert_eq!(a.snapshot(), b.snapshot());
     assert_eq!(b.find(SSHD[4]), a.find(SSHD[4]));
 }
+
+#[test]
+fn drain3_only_digits_take_the_wildcard_branch() {
+    // Python: "½".isdigit() is False, "²".isdigit() and "٣".isdigit() are True.
+    for (token, routed) in [("½", false), ("Ⅷ", false), ("²", true), ("٣", true)] {
+        let mut d = drain(Config::default());
+        d.train(&format!("{token} a b c"));
+        assert_eq!(d.find("other a b c"), None);
+        let t = d.train("other a b c");
+        assert_eq!(t.change == Change::TemplateChanged, routed, "{token}");
+    }
+}

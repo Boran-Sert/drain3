@@ -5,6 +5,7 @@ use std::borrow::Cow;
 
 use smallvec::SmallVec;
 
+use crate::digits::is_digit;
 use crate::mask::{Masker, Span, SPAN};
 
 /// Inline capacity of the token buffer. Lines with more tokens spill to the heap.
@@ -18,15 +19,14 @@ pub(crate) fn is_space(c: char) -> bool {
     c.is_whitespace() || ('\x1c'..='\x1f').contains(&c)
 }
 
-/// Same predicate as Python's `any(ch.isdigit() for ch in s)`, approximated
-/// for non-ASCII with `char::is_numeric`.
+/// Same predicate as Python's `any(ch.isdigit() for ch in s)`.
 #[inline]
 pub(crate) fn has_numbers(s: &str) -> bool {
     let b = s.as_bytes();
     if b.iter().any(u8::is_ascii_digit) {
         return true;
     }
-    !s.is_ascii() && s.chars().any(|c| !c.is_ascii() && c.is_numeric())
+    !s.is_ascii() && s.chars().any(|c| !c.is_ascii() && is_digit(c))
 }
 
 /// Token separators: whitespace plus single-character extra delimiters.

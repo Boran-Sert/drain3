@@ -41,6 +41,7 @@
 //! - `serde`: `Serialize`/`Deserialize` for [`Drain`] (via [`Snapshot`]) and [`Config`].
 
 mod config;
+mod digits;
 mod drain;
 mod intern;
 mod mask;
