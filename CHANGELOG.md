@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Tokens such as `½` and `Ⅷ` are no longer routed to the wildcard branch: the digit check now
+  equals Python's `str.isdigit()`, as in Drain3.
+- `python/`: a Python binding, `drain3-rs`, that clusters a block of tokenized lines in one call.
+
 ## 0.4.0
 
 A rewrite. The crate now implements [logpai/Drain3]'s algorithm exactly:
