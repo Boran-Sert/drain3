@@ -46,6 +46,8 @@ Every Drain3 setting is supported: `depth`, `sim_threshold`, `max_children`,
 `parametrize_numeric_tokens`, masking, and the `never`/`fallback`/`always` match strategies.
 Upgrading from 0.3: see [CHANGELOG.md](CHANGELOG.md).
 
+From Python: see [python/](python/README.md).
+
 ## Comparison
 
 These results were measured on an Apple M4 (24 GiB, macOS 27.0.1) with rustc 1.97.1, Go 1.27.3,

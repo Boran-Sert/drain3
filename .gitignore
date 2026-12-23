@@ -1,5 +1,8 @@
 /Cargo.lock
 /target
+/python/target
+/python/Cargo.lock
+/python/dist
 .opencode/
 .sisyphus/run-continuation/
 project-recap.html
