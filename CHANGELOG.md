@@ -5,6 +5,8 @@
 - Tokens such as `½` and `Ⅷ` are no longer routed to the wildcard branch: the digit check now
   equals Python's `str.isdigit()`, as in Drain3.
 - `python/`: a Python binding, `drain3-rs`, that clusters a block of tokenized lines in one call.
+- `drain3-rs` 0.2.0: `TokenizedBlock` splits lines into tokens, clusters them and divides them into
+  columns without making the tokens Python objects.
 
 ## 0.4.0
 
